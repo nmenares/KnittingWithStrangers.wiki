@@ -66,6 +66,6 @@ Note: All other components are rendered inside of MainPage
 
 ## Session 
 * SessionFormContainer + SessionForm
-  *State: errors.login
+  * State: errors.login
 
 
