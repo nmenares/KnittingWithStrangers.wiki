@@ -37,11 +37,11 @@ Note: All other components are rendered inside of MainPage
       * state: user[:id, :username, :email, :phone ]
     * Tea Time Description 
     * Host Name
-      *state: host[:username], knittingtime[:host_id]
+      * state: host[:username], knittingtime[:host_id]
     * Host Photo
-      *state: host[:username, :img_url
+      * state: host[:username, :img_url
     * Host Overview
-      *state: host[:username, :overview]
+      * state: host[:username, :overview]
 
 ## User Profile (Dashboard)
 * UserProfileContainer + UserProfile
