@@ -1,1 +1,1 @@
-Knitting With Strangers, a Tea With Strangers clone, is a social media application that allows five strangers meet in a park or cafe with a Host to have a two-hour conversation, with no particular subject, but knitting.
+Knitting With Strangers, a Tea With Strangers clone, is a social media application that allows five strangers to meet in a park or cafe with a Host to have a two-hour conversation, with no particular subject, but knitting.
