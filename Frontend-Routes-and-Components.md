@@ -21,9 +21,9 @@ Note: All other components are rendered inside of MainPage
     * City
       * state: knittingtime[:city]
     * Knitting Time List
-      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :name ]
+      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ]
     * Knitting Time City List
-      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :name ]
+      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ]
     * Knitting Time
       * state: knittingtime[:date, :hour, :address, :city, :host_id]
 
@@ -32,27 +32,27 @@ Note: All other components are rendered inside of MainPage
   * State: host, user, knittingtime 
   * Components: 
     * Knitting Time Overview
-      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :name]
+      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username]
     * Knitting Time Join Form
-      * state: user[:id, :name, :email, :phone ]
+      * state: user[:id, :username, :email, :phone ]
     * Tea Time Description 
     * Host Name
-      *state: host[:name], knittingtime[:host_id]
+      *state: host[:username], knittingtime[:host_id]
     * Host Photo
-      *state: host[:name, :photo]
+      *state: host[:username, :img_url
     * Host Overview
-      *state: host[:name, :overview]
+      *state: host[:username, :overview]
 
 ## User Profile (Dashboard)
 * UserProfileContainer + UserProfile
   * State: host, knittingtime 
   * Components: 
     * Side Bar
-      * state: user[:name]
+      * state: user[:username]
     * Knitting Time List
-      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :name ] 
+      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ] 
     * Knitting Time
-      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :name ]
+      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ]
     * Add Knitting Time
 
 ## Hosting Form 
@@ -60,9 +60,9 @@ Note: All other components are rendered inside of MainPage
   * State: host 
   * Components: 
     * Side Bar
-      * state: host[:photo]
+      * state: host[:img_url]
     * Form Host
-      * state: host[:name, :email, :phone, :address, :date, :city, :overview]
+      * state: host[:username, :email, :phone, :address, :date, :city, :overview]
 
 ## Session 
 * SessionFormContainer + SessionForm
