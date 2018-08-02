@@ -20,7 +20,6 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary_key |
 | date        | datetime  | not null              |
-| hour        | string    | not null              |
 | address     | string    | not null              |
 | city        | string    | not null              |
 | host_id     | integer   | not null, indexed     |
