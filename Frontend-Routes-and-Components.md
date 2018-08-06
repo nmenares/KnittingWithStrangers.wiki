@@ -1,71 +1,90 @@
-React Component Hierarchy# 
-## Functional Component Hierarchy
+# Functional Component Hierarchy
 * Root
   * App
     * NavBar
     * Main Page
     * Footer
 
+# Frontend Routes
+* /
+  * Splash
+* /login
+  * Session Form
+* /signup
+  * Session Form
+* /knitting_times
+  * Knitting Times
+* /knitting_times/:kinttingtimeId 
+  * Knitting Time
+* /profile
+  * User Profile 
+* /host 
+  * Host Form 
+
+# Components
+
 ## NavBar
 * SessionButtonsContainer + SessionButtons
   * State: session
 
-Note: All other components are rendered inside of MainPage
-
 ## Knitting Times
-* KinittingTimesContainer + KnittingTimes
+* KnittingTimesContainer + KnittingTimes
   * State: host, knittingtime 
   * Components: 
     * City Filter
-      * state: knittingtime[:city]
+      * State: knittingtime[:city]
     * City
-      * state: knittingtime[:city]
+      * State: knittingtime[:city]
     * Knitting Time List
-      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ]
+      * State: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ]
     * Knitting Time City List
-      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ]
+      * State: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ]
     * Knitting Time
-      * state: knittingtime[:date, :hour, :address, :city, :host_id]
+      * State: knittingtime[:date, :hour, :address, :city, :host_id]
 
 ## Knitting Time
-* KinittingTimeContainer + KnittingTime
+* KnittingTimeContainer + KnittingTime
   * State: host, user, knittingtime 
   * Components: 
     * Knitting Time Overview
-      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username]
+      * State: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username]
     * Knitting Time Join Form
-      * state: user[:id, :username, :email, :phone ]
+      * State: user[:id, :username, :email, :phone ]
     * Tea Time Description 
     * Host Name
-      * state: host[:username], knittingtime[:host_id]
+      * State: host[:username], knittingtime[:host_id]
     * Host Photo
-      * state: host[:username, :img_url
+      * State: host[:username, :img_url
     * Host Overview
-      * state: host[:username, :overview]
+      * State: host[:username, :overview]
 
 ## User Profile (Dashboard)
 * UserProfileContainer + UserProfile
   * State: host, knittingtime 
   * Components: 
     * Side Bar
-      * state: user[:username]
+      * State: user[:username]
     * Knitting Time List
-      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ] 
+      * State: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ] 
     * Knitting Time
-      * state: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ]
+      * State: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ]
     * Add Knitting Time
 
-## Hosting Form 
+## Host Form 
 * HostProfileContainer + HostProfile
   * State: host 
   * Components: 
     * Side Bar
       * state: host[:img_url]
     * Form Host
-      * state: host[:username, :email, :phone, :address, :date, :city, :overview]
+      * State: host[:username, :email, :phone, :address, :date, :city, :overview]
 
 ## Session 
 * SessionFormContainer + SessionForm
   * State: errors.login
+
+## Footer
+
+
 
 
