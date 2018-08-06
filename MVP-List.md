@@ -21,7 +21,7 @@ Knitting With Strangers, a Tea With Strangers clone, is a social media applicati
 * Only logged in users can delete their own knitting times (which they are the host)
 * Only logged in users can update their own knitting times (which they are the host)
 
-6. Dashboard and Profile (08/14/2018, 2 days)
+6. Dashboard and Profile. Only logged in users (08/14/2018, 2 days)
 * Users have a private dashboard of their information and knitting times
 * Users can see two groups of knitting times in the profile: booked and hosted
 * Users can manage their knitting times from this page (delete, update, create and book)
