@@ -1,22 +1,23 @@
 # Backend Routes
 
 ## HTML
-* GET / StaticPagesController#root
+* GET / :point_right: StaticPagesController#root
 
 ## API Endpoints
 
 ### users 
-* GET /api/users -user info and user's knitting times info.
-* POST /api/users -sign up
+* GET /api/users :point_right: user info and user's knitting times info.
+* POST /api/users :point_right: sign up
 
 ### session
-* POST /api/session -log in
-* DELETE /api/session -log out
+* POST /api/session :point_right: log in
+* DELETE /api/session :point_right: log out
 
 ### knitting times
-* GET /api/knittingtimes -index relevant knittingtimes
-* GET /api/knittingtimes/:id -show a specific knittingtime
-* PATCH /api/knittingtimes/:id -update a specific knittingtime (only the host can)
-* POST /api/knittingtimes -create a new knittingtime (only a user can)
-* DELETE /api/knittingtimes/:id -delete a knittingtime (only the host can)
+* GET /api/knittingtimes :point_right: index relevant knittingtimes
+* GET /api/knittingtimes/:id :point_right: show a specific knittingtime
+* POST /api/knittingtimes :point_right: book a new knittingtime (only a user can)
+* POST /api/knittingtimes :point_right: create a new knittingtime (only a user can)
+* PATCH /api/knittingtimes/:id :point_right: update a specific knittingtime (only the host can)
+* DELETE /api/knittingtimes/:id :point_right: delete a knittingtime (only the host can)
 
