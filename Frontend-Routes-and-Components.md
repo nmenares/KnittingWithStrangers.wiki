@@ -14,7 +14,7 @@
   * Session Form
 * /knitting_times
   * Knitting Times
-* /knitting_times/:kinttingtimeId 
+* /knitting_times/:knittingtimeId 
   * Knitting Time
 * /profile
   * User Profile 
