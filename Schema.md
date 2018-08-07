@@ -9,7 +9,7 @@
 | email           | string    | not null, unique          |
 | phone           | string    |                           |
 | password_digest | string    | not null                  |
-| session_token   | string    | not null, unique          |
+| session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -35,7 +35,14 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary_key          |
 | date        | datetime  | not null                       |
-| address     | string    | not null                       |
+| hour        | integer   | not null                       |
+| address_1   | string    | not null                       |
+| address_2   | string    | not null                       |
+| city        | string    | not null                       |
+| state       | string    | not null                       |
+| zip         | string    | not null                       |
+| lat         | string    | not null                       |
+| lon         | string    | not null                       |
 | city_id     | string    | not null, indexed, foreign_key |
 | host_id     | integer   | not null, indexed, foreign_key |      
 | created_at  | datetime  | not null                       |
