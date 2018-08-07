@@ -49,11 +49,12 @@
     * Knitting Time Join Form (prefill currentoUser info)
       * State: user[:id, :username, :email, :phone ]
     * Knitting Time Overview
-      * Host Info
-        * State: user[:id :username], knittingtime[:host_id]
+      * State: user, knittingtime
+      * Host Info (currentUser info)
+        * user[:username, :email, :phone]
       * Host Photo
       * Knitting Time Description
-        * State: knittingtime[:description]
+        * State: knittingtime[:host_id, :description] user[:id, :description]
 
 ## User Profile (Dashboard)
 * UserProfileContainer + UserProfile
