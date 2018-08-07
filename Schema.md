@@ -45,6 +45,7 @@
 | lon         | string    | not null                       |
 | city_id     | string    | not null, indexed, foreign_key |
 | host_id     | integer   | not null, indexed, foreign_key |      
+| description | textarea  | not null                       |  
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
