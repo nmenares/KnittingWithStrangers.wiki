@@ -15,11 +15,11 @@
 * /knitting_times
   * Knitting Times
 * /knitting_times/:knittingtimeId 
-  * Knitting Time
+  * Knitting Time Show
 * /profile
   * User Profile 
-* /host 
-  * Host Form 
+* /users/:userId 
+  * user public ShowPage
 
 # Components
 
@@ -29,55 +29,52 @@
 
 ## Knitting Times
 * KnittingTimesContainer + KnittingTimes
-  * State: host, knittingtime 
+  * State: user, city, knittingtime 
   * Components: 
     * City Filter
-      * State: knittingtime[:city]
+      * State: knittingtime[:city_id], city[:name]
     * City
-      * State: knittingtime[:city]
-    * Knitting Time List
-      * State: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ]
-    * Knitting Time City List
-      * State: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ]
-    * Knitting Time
-      * State: knittingtime[:date, :hour, :address, :city, :host_id]
+      * State: city[:name]
+    * Knitting Time List (Grouped by city)
+    * Knitting Time Details
+      * State: knittingtime[:date, :hour, :address1, :address2, :city, :state, :lat, :lon, :zip, :user_id, :city_id], user[:id, :username], city[:name]
+    * Create Knitting Time
 
 ## Knitting Time
 * KnittingTimeContainer + KnittingTime
-  * State: host, user, knittingtime 
+  * State: user, knittingtime 
   * Components: 
-    * Knitting Time Overview
-      * State: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username]
-    * Knitting Time Join Form
+    * Knitting Time Details
+      * State: knittingtime[:date, :hour, :address1, :address2, :city, :state, :lat, :lon, :zip, :user_id, :city_id, :description], user[:id, :username], city[:name]
+    * Knitting Time Join Form (prefill currentoUser info)
       * State: user[:id, :username, :email, :phone ]
-    * Tea Time Description 
-    * Host Name
-      * State: host[:username], knittingtime[:host_id]
-    * Host Photo
-      * State: host[:username, :img_url
-    * Host Overview
-      * State: host[:username, :overview]
+    * Knitting Time Overview
+      * Host Info
+        * State: user[:id :username], knittingtime[:host_id]
+      * Host Photo
+      * Knitting Time Description
+        * State: knittingtime[:description]
 
 ## User Profile (Dashboard)
 * UserProfileContainer + UserProfile
-  * State: host, knittingtime 
+  * State: user, knittingtime 
   * Components: 
     * Side Bar
       * State: user[:username]
-    * Knitting Time List
-      * State: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ] 
-    * Knitting Time
-      * State: knittingtime[:date, :hour, :address, :city, :host_id], host[:id, :username ]
-    * Add Knitting Time
+    * Knitting Time List (booked)
+      * State: knittingtime[:date, :hour, :address1, :address2, :city, :state, :lat, :lon, :zip, :user_id, :city_id, :description], user[:id, :username]
+    * Knitting Time List (hosted)
+      * State: knittingtime[:date, :hour, :address1, :address2, :city, :state, :lat, :lon, :zip, :user_id, :city_id, :description]
+    * Book Knitting Times (Knitting Times index)
+    * Create Knitting Time (Knitting Time form)
 
-## Host Form 
-* HostProfileContainer + HostProfile
-  * State: host 
+## Knitting Time Form 
+* KnittingTimeFormContainer + KnittingTimeForm
+  * State: knittingTime
   * Components: 
-    * Side Bar
-      * state: host[:img_url]
-    * Form Host
-      * State: host[:username, :email, :phone, :address, :date, :city, :overview]
+    * CurrentUser information (host information)
+    * Knitting Time Details
+      * date, hour, address1, address2, city, state, zip, description
 
 ## Session 
 * SessionFormContainer + SessionForm
