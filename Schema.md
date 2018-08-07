@@ -41,7 +41,7 @@
 | address_2   | string    | not null                       |
 | city        | string    | not null                       |
 | state       | string    | not null                       |
-| zip         | string    | not null                       |
+| zip         | integer   | not null                       |
 | lat         | float     | not null                       |
 | lng         | float     | not null                       |
 | city_id     | string    | not null, indexed, foreign_key |
