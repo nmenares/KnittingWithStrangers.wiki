@@ -1,6 +1,6 @@
 # Database Schema
 
-## Users 
+## user 
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -8,30 +8,79 @@
 | username        | string    | not null, indexed, unique |
 | email           | string    | not null, unique          |
 | phone           | string    |                           |
-| img_url         | string    |                           |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, unique          |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-## Knitting Times
+* has_many :hosted_knitting_times,<br/>
+  foreign_key: :host_id,<br/>
+  class_name: :KnittingTime
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary_key |
-| date        | datetime  | not null              |
-| address     | string    | not null              |
-| city        | string    | not null              |
-| host_id     | integer   | not null, indexed     |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+* has_many :knitting_time_enrollments,<br/>
+  foreign_key: :user_id,<br/>
+  class_name: :KnittingTimeEnrollment
+
+* has_many :knitting_times,<br/>
+  through: :knitting_time_enrollments,<br/>
+  source: :knitting_time
+
+* has_many :guests,<br/>
+  through: :hosted_knitting_times,<br/>
+  source: :guests
+
+## knitting_times
+
+| column name | data type | details                       |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary_key          |
+| date        | datetime  | not null                       |
+| address     | string    | not null                       |
+| city_id     | string    | not null, indexed, foreign_key |
+| host_id     | integer   | not null, indexed, foreign_key |      
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* has_many :enrollments,<br/>
+  foreign_key: :knittingtime_id,<br/>
+  class_name: :KnittingTimeEnrollment
+
+* has_many :guests,<br/>
+  through: :enrollments,<br/>
+  source: :user 
+
+* belongs_to :host,<br/>
+  foreign_key: :host_id,<br/>
+  class_name: User 
+
+* belongs_to :city,<br/>
+  foreign_key: :city_id,<br/>
+  class_name: :City   
 
 
+## knitting_time_enrollment
 
-## Knitting Time Enrollments
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| id              | integer   | not null, primary_key          |
+| user_id         | integer   | not null, indexed, foreign_key |
+| knittingtime_id | integer   | not null, indexed, foreign_key |
 
-| column name     | data type | details               |
-|-----------------|-----------|-----------------------|
-| id              | integer   | not null, primary_key |
-| user_id         | integer   | not null, indexed     |
-| knittingtime_id | integer   | not null, indexed     |
+* belongs_to :user,<br/>
+  foreign_key: :user_id,<br/>
+  class_name: :User 
+
+* belongs_to :knitting_time,<br/>
+  foreign_key: :knittingtime_id,<br/>
+  class_name: :KnittingTime
+
+## city
+
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| id              | integer   | not null, primary_key          |
+| name            | integer   | not null                       |
+
+* has_many :knitting_times,<br/>
+  foreign_key: :city_id,<br/>
+  class_name: :KnittingTime
