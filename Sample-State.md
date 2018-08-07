@@ -9,6 +9,7 @@
         username: "nataly",
         email: "nataly@nataly.com",
         phone: "16501231234",
+        description: 'I am the best knitting socks',
         knittingtimeIds: [4]
       },
      
@@ -17,6 +18,7 @@
         username: "rodrigo",
         email: "rodrigo@rodrigo.com",
         phone: "16500980987",
+        description: 'I love colorfull scarfs',
         knittingtimeIds: [3, 9]
       }  
     },
