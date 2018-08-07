@@ -37,7 +37,7 @@
       * State: city[:name]
     * Knitting Time List (Grouped by city)
     * Knitting Time Details
-      * State: knittingtime[:date, :hour, :address1, :address2, :city, :state, :lat, :lon, :zip, :user_id, :city_id], user[:id, :username], city[:name]
+      * State: knittingtime[:date, :hour, :address1, :address2, :city, :state, :lat, :lon, :zip, :host_id, :city_id], user[:id, :username], city[:name]
     * Create Knitting Time
 
 ## Knitting Time
@@ -45,7 +45,7 @@
   * State: user, knittingtime 
   * Components: 
     * Knitting Time Details
-      * State: knittingtime[:date, :hour, :address1, :address2, :city, :state, :lat, :lon, :zip, :user_id, :city_id, :description], user[:id, :username], city[:name]
+      * State: knittingtime[:date, :hour, :address1, :address2, :city, :state, :lat, :lon, :zip, :host_id, :city_id, :description], user[:id, :username], city[:name]
     * Knitting Time Join Form (prefill currentoUser info)
       * State: user[:id, :username, :email, :phone ]
     * Knitting Time Overview
@@ -62,9 +62,9 @@
     * Side Bar
       * State: user[:username]
     * Knitting Time List (booked)
-      * State: knittingtime[:date, :hour, :address1, :address2, :city, :state, :lat, :lon, :zip, :user_id, :city_id, :description], user[:id, :username]
+      * State: knittingtime[:date, :hour, :address1, :address2, :city, :state, :lat, :lon, :zip, :host_id, :city_id, :description], user[:id, :username]
     * Knitting Time List (hosted)
-      * State: knittingtime[:date, :hour, :address1, :address2, :city, :state, :lat, :lon, :zip, :user_id, :city_id, :description]
+      * State: knittingtime[:date, :hour, :address1, :address2, :city, :state, :lat, :lon, :zip, :host_id, :city_id, :description]
     * Book Knitting Times (Knitting Times index)
     * Create Knitting Time (Knitting Time form)
 
