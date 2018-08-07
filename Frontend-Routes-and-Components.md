@@ -20,6 +20,12 @@
   * User Profile 
 * /users/:userId 
   * user public ShowPage
+* /knitting_time/new
+  * knitting time form
+* /knitting_time/:knittingtimeId/update
+  * knitting time form
+* /users/:userId/update
+  * update user form
 
 # Components
 
