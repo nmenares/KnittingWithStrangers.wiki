@@ -1,6 +1,6 @@
 # Database Schema
 
-## user 
+## users
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -58,7 +58,7 @@
   class_name: :City   
 
 
-## knitting_time_enrollment
+## knitting_time_enrollments
 
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
@@ -74,7 +74,7 @@
   foreign_key: :knittingtime_id,<br/>
   class_name: :KnittingTime
 
-## city
+## cities
 
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
