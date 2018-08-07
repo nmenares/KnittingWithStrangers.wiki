@@ -42,8 +42,8 @@
 | city        | string    | not null                       |
 | state       | string    | not null                       |
 | zip         | string    | not null                       |
-| lat         | string    | not null                       |
-| lng         | string    | not null                       |
+| lat         | float     | not null                       |
+| lng         | float     | not null                       |
 | city_id     | string    | not null, indexed, foreign_key |
 | host_id     | integer   | not null, indexed, foreign_key |      
 | description | textarea  | not null                       |  
