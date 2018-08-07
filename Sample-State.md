@@ -9,7 +9,6 @@
         username: "nataly",
         email: "nataly@nataly.com",
         phone: "16501231234",
-        img_url: "https://www.rover.com/blog/wp-content/uploads/2017/06/corgi-flowers-960x540.jpg",
         knittingtimeIds: [4]
       },
      
@@ -18,34 +17,85 @@
         username: "rodrigo",
         email: "rodrigo@rodrigo.com",
         phone: "16500980987",
-        img_url: "http://images.mentalfloss.com/sites/default/files/istock_000016651146_small.jpg",
         knittingtimeIds: [3, 9]
       }  
     },
     
     knittingtimes: {
       3: {
-        id: 3;
-        date: '2018-09-21',
-        address: '1069 Middlefield rd., Palo Alto, CA 95300',
+        id: 3,
+        date: '2018:09:21',
+        hour: 6,
+        address1: '1069 Middlefield rd',
+        address2: '',
         city: 'Palo Alto',
-        host_id: 7   
+        state: 'CA',
+        zip: 95674,
+        lat: 37.775785, 
+        lng: -122.445979, 
+        city_id: 89,
+        host_id: 7,
+        description: 'The perfect time to talk while knitting'   
       },
+
       4: {
-        id: 4;
-        date: '2018:08:10:1800',
-        address: '85 Bush st., San Francisco, CA 94976',
+        id: 4,
+        date: '2018:08:10',   
+        hour: 8,
+        address1: '85 Bush',
+        address2: '543',      
         city: 'San Francisco',
-        host_id: 6    
+        state: 'CA',
+        zip: 98676,
+        lat: 37.775785, 
+        lng: -122.445979, 
+        city_id: 9,
+        host_id: 6,
+        description: 'What about a new warm scarf?'     
       },
+
       9: {
         id: 9;
-        date: '2018:10:22:1600',
-        address: '1987 Monterey Ave., Chicago, OH 67589',
+        date: '2018:10:22',
+        hour: 4,
+        address1: '1987 Monterey Ave',
+        address2: '',      
         city: 'Chicago',
-        host_id: 1    
+        state: 'OH',
+        zip: 56589,
+        lat: 37.775785, 
+        lng: -122.445979, 
+        city_id: 25,
+        host_id: 1,
+        description: 'Lets do some sweters'
       }
-    }  
+    },
+
+    cities: {
+      25: {
+        id: 25,
+        name: 'Chicago'
+      },
+     
+      25: {
+        id: 9,
+        name: 'San Francisco'
+      } 
+    },
+
+    enrollments: {
+      1: {
+        id: 1,
+        user_id: 2,
+        knitting_time: 3
+      },
+     
+      2: {
+        id: 2,
+        user_id: 1,
+        knitting_time: 4
+      } 
+    }
   },
 
   ui: {
