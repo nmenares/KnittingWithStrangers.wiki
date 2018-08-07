@@ -32,7 +32,7 @@
 
 ## knitting_times
 
-| column name | data type | details                       |
+| column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary_key          |
 | date        | date      | not null                       |
@@ -43,8 +43,8 @@
 | city        | string    | not null                       |
 | state       | string    | not null                       |
 | zip         | integer   | not null                       |
-| lat         | float     | not null                       |
-| lng         | float     | not null                       |
+| lat         | float     |                                |
+| lng         | float     |                                |
 | city_id     | string    | not null, indexed, foreign_key |
 | host_id     | integer   | not null, indexed, foreign_key |      
 | description | textarea  | not null                       |  
