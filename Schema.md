@@ -35,8 +35,9 @@
 | column name | data type | details                       |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary_key          |
-| date        | datetime  | not null                       |
-| hour        | integer   | not null                       |
+| date        | date      | not null                       |
+| start_time  | string    | not null                       |
+| end_time    | string    | not null                       |
 | address_1   | string    | not null                       |
 | address_2   | string    | not null                       |
 | city        | string    | not null                       |
