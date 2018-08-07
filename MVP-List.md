@@ -7,7 +7,7 @@ Knitting With Strangers, a Tea With Strangers clone, is a social media applicati
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (become a host and create knitting times, book a knitting time)
 
-3. Index Knitting Times (08/09/2018, 2 days)
+3. Knitting Times in City (08/09/2018, 2 days)
 * Everyone can view all knitting times (a list)
 * Everyone can click any knitting time and be redirected to the knitting time page
 * Knitting times are grouped by City. It means, there is a main index of Cities, each City contains a list with its Knitting Times.
