@@ -39,7 +39,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* `areay_id` refers to `areas`
+* `area_id` refers to `areas`
 * `host_id` refers to `users`
 * index on `area_id`
 * index on `host_id`
