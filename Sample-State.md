@@ -21,19 +21,20 @@
       }  
     },
     
-    knittingtimes: {
+    knittingTimes: {
       3: {
         id: 3,
         date: '2018:09:21',
-        hour: 6,
+        start_time: '6PM',
+        end_time: '8PM',
         address1: '1069 Middlefield rd',
         address2: '',
         city: 'Palo Alto',
         state: 'CA',
         zip: 95674,
-        lat: 37.775785, 
-        lng: -122.445979, 
-        city_id: 89,
+        lat: '', 
+        lng: '', 
+        area_id: 89,
         host_id: 7,
         description: 'The perfect time to talk while knitting'   
       },
@@ -41,15 +42,16 @@
       4: {
         id: 4,
         date: '2018:08:10',   
-        hour: 8,
+        start_time: '4PM',
+        end_time: '6PM',
         address1: '85 Bush',
         address2: '543',      
         city: 'San Francisco',
         state: 'CA',
         zip: 98676,
-        lat: 37.775785, 
-        lng: -122.445979, 
-        city_id: 9,
+        lat: '', 
+        lng: '', 
+        area_id: 9,
         host_id: 6,
         description: 'What about a new warm scarf?'     
       },
@@ -57,21 +59,22 @@
       9: {
         id: 9;
         date: '2018:10:22',
-        hour: 4,
+        start_time: '5PM',
+        end_time: '6PM',
         address1: '1987 Monterey Ave',
         address2: '',      
         city: 'Chicago',
         state: 'OH',
         zip: 56589,
-        lat: 37.775785, 
-        lng: -122.445979, 
-        city_id: 25,
+        lat: '', 
+        lng: '', 
+        area_id: 25,
         host_id: 1,
         description: 'Lets do some sweters'
       }
     },
 
-    cities: {
+    areas: {
       25: {
         id: 25,
         name: 'Chicago'
@@ -79,11 +82,11 @@
      
       25: {
         id: 9,
-        name: 'San Francisco'
+        name: 'San Francisco BA'
       } 
     },
 
-    enrollments: {
+    knittingTimeEnrollments: {
       1: {
         id: 1,
         user_id: 2,
