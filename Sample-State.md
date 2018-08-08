@@ -2,7 +2,7 @@
 
 ```js
 {
-  `entities`: {
+  entities: {
     users: {
       1: {
         id: 1,
@@ -101,17 +101,17 @@
     }
   },
 
-  `ui`: {
+  ui: {
     loading: true/false
   },
 
-  `errors`: {
+  errors: {
     login: ["Incorrect username/password combination"],
     signup: ["username/email cannot be blank"],
     knittingtimejoinform: ["username/email cannot be blank"],
     hostform: ["All fields are needed"]
   },
 
-  `session`: { currentUserId: 2 }
+  session: { currentUserId: 2 }
 }
 ```
