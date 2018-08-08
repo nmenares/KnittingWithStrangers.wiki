@@ -1,31 +1,31 @@
 # Functional Component Hierarchy
-* Root
-  * App
-    * NavBar
+* `Root`
+  * `App`
+    * `NavBar`
     * Main Page
-    * Footer
+    * `Footer`
 
 # Frontend Routes
-* /
-  * Splash
-* /login
-  * Session Form
-* /signup
-  * Session Form
-* /knitting_times
-  * Knitting Times
-* /knitting_times/:knittingtimeId 
-  * Knitting Time Show
-* /profile
-  * User Profile 
-* /users/:userId 
-  * user public ShowPage
-* /knitting_time/new
-  * knitting time form
-* /knitting_time/:knittingtimeId/update
-  * knitting time form
-* /users/:userId/update
-  * update user form
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/knittingtimes`
+  * `KnittingTimes`
+* `/knittingtimes/:knittingtimeId`
+  * `KnittingTimeShow`
+* `/profile`
+  * `UserProfile` 
+* `/users/:userId` 
+  * `UserShowPage`
+* `/knittingtime/new`
+  * `KnittingTimeForm`
+* `/knittingtime/:knittingtimeId/update`
+  * `KnittingTimeForm`
+* `/users/:userId/update`
+  * `UpdateUserForm`
 
 # Components
 
