@@ -33,15 +33,15 @@
 | `zip`         | integer   | not null                       |
 | `lat`         | float     |                                |
 | `lng`         | float     |                                |
-| `city_id`     | string    | not null, indexed, foreign_key |
+| `area_id`     | string    | not null, indexed, foreign_key |
 | `host_id`     | integer   | not null, indexed, foreign_key |      
 | `description` | textarea  | not null                       |  
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-* `city_id` refers to `cities`
+* `areay_id` refers to `areas`
 * `host_id` refers to `users`
-* index on `city_id`
+* index on `area_id`
 * index on `host_id`
 
 ## knitting_time_enrollments
