@@ -27,13 +27,13 @@
 | `start_time`  | string    | not null                       |
 | `end_time`    | string    | not null                       |
 | `address_1`   | string    | not null                       |
-| `address_2`   | string    | not null                       |
+| `address_2`   | string    |                                |
 | `city`        | string    | not null                       |
 | `state`       | string    | not null                       |
 | `zip`         | integer   | not null                       |
 | `lat`         | float     |                                |
 | `lng`         | float     |                                |
-| `area_id`     | string    | not null, indexed, foreign_key |
+| `area_id`     | integer   | not null, indexed, foreign_key |
 | `host_id`     | integer   | not null, indexed, foreign_key |      
 | `description` | textarea  | not null                       |  
 | `created_at`  | datetime  | not null                       |
